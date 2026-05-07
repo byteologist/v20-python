@@ -6,11 +6,7 @@ Installation
 
 Install using pip::
 
-	pip install v20
-
-If you don't wish to use pip::
-
-	git clone https://github.com/oanda/v20-python.git
+	pip install "git+https://github.com/byteologist/v20-python.git/#subdirectory=src"
 
 Documentation
 #############
